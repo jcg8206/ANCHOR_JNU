@@ -1,0 +1,27 @@
+{
+  "users": {
+    "anchor": {
+      "name": "앵커사업단",
+      "role": "admin",
+      "pw": "pbkdf2_sha256$200000$V07ot6jjMk2NiR8/Htk2gQ==$gOZJjetg730rq03hIU5V/FvXsLB0Wy3EyH44Va9HchE=",
+      "businesses": [],
+      "active": true,
+      "must_change": false,
+      "created": "2026-11-27 09:41:57",
+      "last_login": "2026-11-30 13:05:07"
+    },
+    "kyj277": {
+      "name": "김유진",
+      "role": "staff",
+      "pw": "pbkdf2_sha256$200000$GS88puHyUOA3O9ZclmGp3w==$SU5gxXNzXF9aAKE4Y8E6oHM6wcWYkPN9FYOw586gqtk=",
+      "businesses": [
+        "대학 자원 공유 커뮤니버시티 운영"
+      ],
+      "active": true,
+      "affil": "4-1담당 / 평생교육팀",
+      "must_change": false,
+      "created": "2026-11-27 14:44:22",
+      "last_login": "2026-11-30 10:35:15"
+    }
+  }
+}
